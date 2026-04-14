@@ -1,0 +1,5 @@
+# Mistake: Legal Research - Jurisdiction Verification
+
+**What went wrong:** During research on Argentina's DNDA position on AI authorship, initial search results returned a DNDA opinion from Colombia (Bogotá) at prensajuridica.com and a DNDA concept document from abogadotic.com — both from Colombia's Dirección Nacional del Derecho de Autor, not Argentina's. Multiple Latin American countries have agencies with the same name "DNDA." If I had not caught this, the report would have incorrectly attributed Colombia's position to Argentina's regulatory body.
+
+**Correction:** Always verify which country's DNDA is being referenced by checking: (1) the physical address of the agency mentioned in the document (Bogotá = Colombia, Buenos Aires = Argentina), (2) the country-specific URL structure (.gov.co vs .gob.ar), (3) references to country-specific legislation (e.g., Decisión Andina 351 = Andean Community, relevant to Colombia but not Argentina). When citing comparative DNDA opinions, clearly label them with the country of origin and explicitly state they have no legal force in the target jurisdiction.

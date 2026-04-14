@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.claude/
+workspaces/.session_state.json
+workspaces/.staging/
